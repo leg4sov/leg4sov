@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="765" height="138" viewBox="0 0 765 138">
+<style>
+text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c9d1d9}
+.o{fill:#8b949e} .usr{fill:#2dd4bf;font-weight:bold} .path{fill:#58a6ff} .cmd{fill:#e6edf3} .ls{fill:#2dd4bf;font-weight:bold}
+.t{font:13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8b949e}
+.blink{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+.all{animation:all 10.0s linear infinite} @keyframes all{0%,93%{opacity:1}97%,100%{opacity:0}}
+@keyframes a0{0%,4.00%{opacity:0}4.10%{opacity:1}}.a0{animation:a0 10.0s linear infinite}
+@keyframes m0{0%,7.00%{transform:translateX(0)}16.00%,100%{transform:translateX(84px)}}.m0{animation:m0 10.0s steps(10) infinite}
+@keyframes c0{0%,4.00%{opacity:0}4.10%{opacity:1}35.90%{opacity:1}36.00%,100%{opacity:0}}.c0{animation:c0 10.0s linear infinite}
+@keyframes a1{0%,19.00%{opacity:0}19.10%{opacity:1}}.a1{animation:a1 10.0s linear infinite}
+@keyframes a1w0{0%,19.00%{opacity:0}19.10%{opacity:1}}.a1w0{animation:a1w0 10.0s linear infinite}
+@keyframes a1w1{0%,20.80%{opacity:0}20.90%{opacity:1}}.a1w1{animation:a1w1 10.0s linear infinite}
+@keyframes a1w2{0%,22.60%{opacity:0}22.70%{opacity:1}}.a1w2{animation:a1w2 10.0s linear infinite}
+@keyframes a1w3{0%,24.40%{opacity:0}24.50%{opacity:1}}.a1w3{animation:a1w3 10.0s linear infinite}
+@keyframes a1w4{0%,26.20%{opacity:0}26.30%{opacity:1}}.a1w4{animation:a1w4 10.0s linear infinite}
+@keyframes a1w5{0%,28.00%{opacity:0}28.10%{opacity:1}}.a1w5{animation:a1w5 10.0s linear infinite}
+@keyframes a2{0%,36.00%{opacity:0}36.10%{opacity:1}}.a2{animation:a2 10.0s linear infinite}
+@keyframes c2{0%,36.00%{opacity:0}36.10%{opacity:1}}.c2{animation:c2 10.0s linear infinite}
+</style>
+<rect x=".5" y=".5" width="764" height="137" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M.5 34.5V10.5a10 10 0 0 1 10-10h744a10 10 0 0 1 10 10v24z" fill="#161b22" stroke="#30363d"/>
+<text class="t" x="382.5" y="22" text-anchor="middle">leg4sov@github: ~</text>
+<circle cx="743" cy="17.5" r="8" fill="#30363d"/>
+<path d="M740 14.5l6 6m0-6l-6 6" stroke="#8b949e" stroke-width="1.5"/>
+<g class="all">
+<text class="a0" x="24" y="66" textLength="151" lengthAdjust="spacingAndGlyphs"><tspan class="usr">leg4sov@github</tspan><tspan class="o">:</tspan><tspan class="path">~</tspan><tspan class="o">$ </tspan></text>
+<text class="a0 cmd" x="175" y="66" textLength="84" lengthAdjust="spacingAndGlyphs">ls ~/stack</text>
+<rect class="m0" x="175" y="51" width="94" height="20" fill="#0d1117"/>
+<g class="c0"><g class="blink"><rect class="m0" x="176" y="53" width="8" height="16" fill="#2dd4bf"/></g></g>
+<text class="a1w0 ls" x="24" y="88" textLength="25" lengthAdjust="spacingAndGlyphs">c++</text>
+<text class="a1w1 ls" x="66" y="88" textLength="50" lengthAdjust="spacingAndGlyphs">python</text>
+<text class="a1w2 ls" x="133" y="88" textLength="84" lengthAdjust="spacingAndGlyphs">javascript</text>
+<text class="a1w3 ls" x="234" y="88" textLength="34" lengthAdjust="spacingAndGlyphs">bash</text>
+<text class="a1w4 ls" x="284" y="88" textLength="42" lengthAdjust="spacingAndGlyphs">linux</text>
+<text class="a1w5 ls" x="343" y="88" textLength="25" lengthAdjust="spacingAndGlyphs">git</text>
+<text class="a2" x="24" y="110" textLength="151" lengthAdjust="spacingAndGlyphs"><tspan class="usr">leg4sov@github</tspan><tspan class="o">:</tspan><tspan class="path">~</tspan><tspan class="o">$ </tspan></text>
+<g class="c2"><g class="blink"><rect x="176" y="97" width="8" height="16" fill="#2dd4bf"/></g></g>
+</g>
+</svg>
