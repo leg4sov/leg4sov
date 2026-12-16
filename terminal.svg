@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="765" height="248" viewBox="0 0 765 248">
+<style>
+text{font:14px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c9d1d9}
+.o{fill:#8b949e} .usr{fill:#2dd4bf;font-weight:bold} .path{fill:#58a6ff} .cmd{fill:#e6edf3}
+.t{font:13px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#8b949e}
+.blink{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+.all{animation:all 16.0s linear infinite} @keyframes all{0%,93%{opacity:1}97%,100%{opacity:0}}
+@keyframes a0{0%,2.50%{opacity:0}2.56%{opacity:1}}.a0{animation:a0 16.0s linear infinite}
+@keyframes m0{0%,4.38%{transform:translateX(0)}7.75%,100%{transform:translateX(50px)}}.m0{animation:m0 16.0s steps(6) infinite}
+@keyframes c0{0%,2.50%{opacity:0}2.56%{opacity:1}13.06%{opacity:1}13.12%,100%{opacity:0}}.c0{animation:c0 16.0s linear infinite}
+@keyframes a1{0%,9.38%{opacity:0}9.44%{opacity:1}}.a1{animation:a1 16.0s linear infinite}
+@keyframes a2{0%,13.12%{opacity:0}13.19%{opacity:1}}.a2{animation:a2 16.0s linear infinite}
+@keyframes m2{0%,15.00%{transform:translateX(0)}22.31%,100%{transform:translateX(109px)}}.m2{animation:m2 16.0s steps(13) infinite}
+@keyframes c2{0%,13.12%{opacity:0}13.19%{opacity:1}28.69%{opacity:1}28.75%,100%{opacity:0}}.c2{animation:c2 16.0s linear infinite}
+@keyframes a3{0%,23.75%{opacity:0}23.81%{opacity:1}}.a3{animation:a3 16.0s linear infinite}
+@keyframes a4{0%,24.69%{opacity:0}24.75%{opacity:1}}.a4{animation:a4 16.0s linear infinite}
+@keyframes a5{0%,28.75%{opacity:0}28.81%{opacity:1}}.a5{animation:a5 16.0s linear infinite}
+@keyframes m5{0%,30.62%{transform:translateX(0)}36.81%,100%{transform:translateX(92px)}}.m5{animation:m5 16.0s steps(11) infinite}
+@keyframes c5{0%,28.75%{opacity:0}28.81%{opacity:1}41.19%{opacity:1}41.25%,100%{opacity:0}}.c5{animation:c5 16.0s linear infinite}
+@keyframes a6{0%,37.50%{opacity:0}37.56%{opacity:1}}.a6{animation:a6 16.0s linear infinite}
+@keyframes a7{0%,41.25%{opacity:0}41.31%{opacity:1}}.a7{animation:a7 16.0s linear infinite}
+@keyframes c7{0%,41.25%{opacity:0}41.31%{opacity:1}}.c7{animation:c7 16.0s linear infinite}
+</style>
+<rect x=".5" y=".5" width="764" height="247" rx="10" fill="#0d1117" stroke="#30363d"/>
+<path d="M.5 34.5V10.5a10 10 0 0 1 10-10h744a10 10 0 0 1 10 10v24z" fill="#161b22" stroke="#30363d"/>
+<text class="t" x="382.5" y="22" text-anchor="middle">leg4sov@github: ~</text>
+<circle cx="743" cy="17.5" r="8" fill="#30363d"/>
+<path d="M740 14.5l6 6m0-6l-6 6" stroke="#8b949e" stroke-width="1.5"/>
+<g class="all">
+<text class="a0" x="24" y="66" textLength="151" lengthAdjust="spacingAndGlyphs"><tspan class="usr">leg4sov@github</tspan><tspan class="o">:</tspan><tspan class="path">~</tspan><tspan class="o">$ </tspan></text>
+<text class="a0 cmd" x="175" y="66" textLength="50" lengthAdjust="spacingAndGlyphs">whoami</text>
+<rect class="m0" x="175" y="51" width="60" height="20" fill="#0d1117"/>
+<g class="c0"><g class="blink"><rect class="m0" x="176" y="53" width="8" height="16" fill="#2dd4bf"/></g></g>
+<text class="a1 o" x="24" y="88" textLength="59" lengthAdjust="spacingAndGlyphs">leg4sov</text>
+<text class="a2" x="24" y="110" textLength="151" lengthAdjust="spacingAndGlyphs"><tspan class="usr">leg4sov@github</tspan><tspan class="o">:</tspan><tspan class="path">~</tspan><tspan class="o">$ </tspan></text>
+<text class="a2 cmd" x="175" y="110" textLength="109" lengthAdjust="spacingAndGlyphs">cat about.txt</text>
+<rect class="m2" x="175" y="95" width="119" height="20" fill="#0d1117"/>
+<g class="c2"><g class="blink"><rect class="m2" x="176" y="97" width="8" height="16" fill="#2dd4bf"/></g></g>
+<text class="a3 o" x="24" y="132" textLength="361" lengthAdjust="spacingAndGlyphs">IT Systems &amp; Network Administration student</text>
+<text class="a4 o" x="24" y="154" textLength="202" lengthAdjust="spacingAndGlyphs">networks + cybersecurity</text>
+<text class="a5" x="24" y="176" textLength="151" lengthAdjust="spacingAndGlyphs"><tspan class="usr">leg4sov@github</tspan><tspan class="o">:</tspan><tspan class="path">~</tspan><tspan class="o">$ </tspan></text>
+<text class="a5 cmd" x="175" y="176" textLength="92" lengthAdjust="spacingAndGlyphs">cat now.txt</text>
+<rect class="m5" x="175" y="161" width="102" height="20" fill="#0d1117"/>
+<g class="c5"><g class="blink"><rect class="m5" x="176" y="163" width="8" height="16" fill="#2dd4bf"/></g></g>
+<text class="a6 o" x="24" y="198" textLength="336" lengthAdjust="spacingAndGlyphs">C++ · computer architecture · networking</text>
+<text class="a7" x="24" y="220" textLength="151" lengthAdjust="spacingAndGlyphs"><tspan class="usr">leg4sov@github</tspan><tspan class="o">:</tspan><tspan class="path">~</tspan><tspan class="o">$ </tspan></text>
+<g class="c7"><g class="blink"><rect x="176" y="207" width="8" height="16" fill="#2dd4bf"/></g></g>
+</g>
+</svg>
