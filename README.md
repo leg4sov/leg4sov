@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=2DD4BF&center=true&vCenter=true&width=560&lines=%24+whoami+%E2%86%92+leg4sov;IT+Systems+%26+Network+Administration+student;networks+%2B+cybersecurity;currently%3A+C%2B%2B+%26+computer+architecture" alt="typing"/>
+  <img src="./terminal.svg" width="100%" alt="terminal"/>
 </p>
 
 <br/>
