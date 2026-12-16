@@ -1,21 +1,15 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2dd4bf,100:30363d&height=120&section=header&text=leg4sov&fontSize=42&fontColor=ffffff&fontAlignY=55" width="100%"/>
+<p align="center">
+  <img src="./header.svg" width="100%" alt="leg4sov"/>
+</p>
 
 <p align="center">
   <a href="https://b4sov.com"><img src="https://img.shields.io/badge/b4sov.com-2dd4bf?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Fedora-30363d?style=flat-square&logo=fedora&logoColor=2dd4bf"/>
-  <img src="https://img.shields.io/badge/ASIR-2nd%20year-30363d?style=flat-square&labelColor=2dd4bf"/>
+  <img src="https://img.shields.io/badge/IT%20Systems%20%26%20Network%20Administration-student-30363d?style=flat-square&labelColor=2dd4bf"/>
 </p>
 
-### `~/about`
-
-```bash
-$ whoami
-leg4sov  # sysadmin student, networks + cybersecurity
-$ cat focus.txt
-→ C++ & computer architecture
-→ networking (Cisco)
-→ small tools that make studying easier
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=2DD4BF&center=true&vCenter=true&width=560&lines=%24+whoami+%E2%86%92+leg4sov;networks+%2B+cybersecurity;currently%3A+C%2B%2B+%26+computer+architecture;building+small+tools+to+study+smarter" alt="typing"/>
+</p>
 
 ### `~/stack`
 
