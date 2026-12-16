@@ -3,32 +3,23 @@
 </p>
 
 <p align="center">
-  <a href="https://b4sov.com"><img src="https://img.shields.io/badge/b4sov.com-2dd4bf?style=flat-square&logo=googlechrome&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/IT%20Systems%20%26%20Network%20Administration-student-30363d?style=flat-square&labelColor=2dd4bf"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=2DD4BF&center=true&vCenter=true&width=560&lines=%24+whoami+%E2%86%92+leg4sov;IT+Systems+%26+Network+Administration+student;networks+%2B+cybersecurity;currently%3A+C%2B%2B+%26+computer+architecture" alt="typing"/>
 </p>
+
+<br/>
+
+<h3 align="center"><code>~/stack</code></h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=2DD4BF&center=true&vCenter=true&width=560&lines=%24+whoami+%E2%86%92+leg4sov;networks+%2B+cybersecurity;currently%3A+C%2B%2B+%26+computer+architecture;building+small+tools+to+study+smarter" alt="typing"/>
+  <img src="https://skillicons.dev/icons?i=cpp,python,js,bash,linux,git&theme=dark" alt="stack"/>
 </p>
 
-### `~/stack`
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/C++-30363d?style=flat-square&logo=cplusplus&logoColor=2dd4bf"/>
-  <img src="https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=2dd4bf"/>
-  <img src="https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=2dd4bf"/>
-  <img src="https://img.shields.io/badge/Bash-30363d?style=flat-square&logo=gnubash&logoColor=2dd4bf"/>
-  <img src="https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=2dd4bf"/>
-  <img src="https://img.shields.io/badge/Cisco-30363d?style=flat-square&logo=cisco&logoColor=2dd4bf"/>
+<h3 align="center"><code>~/projects</code></h3>
+
+<p align="center">
+  <a href="https://github.com/leg4sov/Bamboo-Notes"><img src="https://github-readme-stats.vercel.app/api/pin/?username=leg4sov&repo=Bamboo-Notes&bg_color=0d1117&title_color=2dd4bf&text_color=8b949e&icon_color=2dd4bf&border_color=30363d" width="49%"/></a>
+  <a href="https://github.com/leg4sov/CISCO-PACKET-TRACER---EXERCISES"><img src="https://github-readme-stats.vercel.app/api/pin/?username=leg4sov&repo=CISCO-PACKET-TRACER---EXERCISES&bg_color=0d1117&title_color=2dd4bf&text_color=8b949e&icon_color=2dd4bf&border_color=30363d" width="49%"/></a>
+  <a href="https://github.com/leg4sov/PROGRAMING-EXERCISES"><img src="https://github-readme-stats.vercel.app/api/pin/?username=leg4sov&repo=PROGRAMING-EXERCISES&bg_color=0d1117&title_color=2dd4bf&text_color=8b949e&icon_color=2dd4bf&border_color=30363d" width="49%"/></a>
 </p>
-
-### `~/projects`
-
-| | |
-|---|---|
-| 🎋 **[Bamboo-Notes](https://github.com/leg4sov/Bamboo-Notes)** | Class recordings → study notes. WhisperX + local LLM, 100% local. |
-| 💧 **[aqua-client](https://github.com/leg4sov/aqua-client)** | Moodle quiz helper powered by Gemini. |
-| 📝 **[desktop-note](https://github.com/leg4sov/desktop-note)** | Minimal sticky note + to-do for the GNOME desktop. |
-| ⚙️ **[PROGRAMING-EXERCISES](https://github.com/leg4sov/PROGRAMING-EXERCISES)** | C++ exercises from jutge.com and others. |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:30363d,100:2dd4bf&height=4&section=footer" width="100%"/>
