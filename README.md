@@ -24,5 +24,5 @@
 <h3 align="center"><code>~/web</code></h3>
 
 <p align="center">
-  <a href="https://b4sov.com"><code>→ b4sov.com</code></a>
+  <a href="https://b4sov.com"><img src="./web.svg" alt="b4sov.com"/></a>
 </p>
